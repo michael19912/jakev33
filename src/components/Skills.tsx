@@ -4,32 +4,20 @@ import { useRef } from 'react';
 
 const skillCategories = [
   {
-    title: 'Programming & Analytics',
-    skills: ['Python', 'Java', 'C++', 'C', 'JavaScript', 'TypeScript', 'R', 'SQL', 'Pandas', 'NumPy', 'Scikit-learn', 'SciPy', 'Statsmodels'],
+    title: 'Frontend',
+    skills: ['Javascript', 'TypeScript', 'React', 'Next', 'Vue', 'Nuxt', 'Angular', 'Svelte', 'Sveltekit', 'React Native',],
   },
   {
-    title: 'AI Agents & Intelligent Automation',
-    skills: ['LLM Integrations', 'n8n Agent Development', 'RAG Pipelines', 'AI Automation', 'Knowledge Base Engineering'],
+    title: 'Backend',
+    skills: ['Node', 'Express', 'Nest', 'PHP', 'Laravel', 'Python', 'Django', 'FastAPI'],
   },
   {
-    title: 'Data Visualization & BI',
-    skills: ['Tableau', 'Power BI', 'Matplotlib', 'Seaborn', 'Plotly', 'Looker Studio', 'Excel Pivot Tables'],
+    title: 'Database',
+    skills: ['MySQL', 'PostgreSQL', 'MongoDB', 'Redis', 'Firebase', 'Supabase',],
   },
   {
-    title: 'Machine Learning & AI',
-    skills: ['Supervised ML', 'Unsupervised ML', 'Regression', 'Classification', 'Clustering', 'NLP', 'Deep Learning', 'PyTorch'],
-  },
-  {
-    title: 'Databases & Cloud',
-    skills: ['MySQL', 'PostgreSQL', 'SQL Server', 'MongoDB', 'AWS S3', 'AWS EC2', 'Microsoft Azure', 'Google Cloud'],
-  },
-  {
-    title: 'Tools & Platforms',
-    skills: ['Git/GitHub', 'Jupyter', 'VS Code', 'Docker', 'JIRA', 'Confluence', 'Trello', 'MS Visio', 'Lucidchart'],
-  },
-  {
-    title: 'Algorithms & Competitive Programming',
-    skills: ['Dynamic Programming', 'Greedy Algorithms', 'Data Structures', 'Time Complexity', 'Optimization', 'Problem Solving'],
+    title: 'Cloud & DevOps',
+    skills: ['Git', 'Docker', 'GCP', 'jira', 'Kubernetes', 'Cypress', 'AWS', 'Azure'],
   },
 ];
 

@@ -56,9 +56,9 @@ export const Contact = () => {
           <h2 className="font-display text-3xl sm:text-4xl font-bold mb-4">
             Let's <span className="gradient-text">Connect</span>
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
+          {/* <p className="text-muted-foreground max-w-2xl mx-auto">
             Have a project in mind or want to discuss data science opportunities? I'd love to hear from you!
-          </p>
+          </p> */}
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
@@ -80,7 +80,7 @@ export const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Email</p>
-                  <p className="font-medium group-hover:text-primary transition-colors">dineshbarri1997@gmail.com</p>
+                  <p className="font-medium group-hover:text-primary transition-colors">charleswest552@yahoo.com</p>
                 </div>
               </a>
 
@@ -93,7 +93,7 @@ export const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Phone</p>
-                  <p className="font-medium group-hover:text-primary transition-colors">+353 89 203 3146</p>
+                  <p className="font-medium group-hover:text-primary transition-colors">+1 (805) 395-2690</p>
                 </div>
               </a>
 
@@ -103,7 +103,7 @@ export const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Location</p>
-                  <p className="font-medium">Dublin, Ireland 🇮🇪</p>
+                  <p className="font-medium">Tennessee, United States</p>
                 </div>
               </div>
             </div>
@@ -112,13 +112,13 @@ export const Contact = () => {
             <div className="mt-8">
               <p className="text-sm text-muted-foreground mb-4">Connect on social media</p>
               <div className="flex gap-3">
-                <a href="https://www.linkedin.com/in/dinesh-barri/" target="_blank" rel="noopener noreferrer" className="social-icon">
+                <a href="https://www.linkedin.com/in/charles-west-bb3082399/" target="_blank" rel="noopener noreferrer" className="social-icon">
                   <Linkedin size={20} />
                 </a>
-                <a href="https://github.com/dineshbarri" target="_blank" rel="noopener noreferrer" className="social-icon">
+                <a href="https://github.com/charleswest10" target="_blank" rel="noopener noreferrer" className="social-icon">
                   <Github size={20} />
                 </a>
-                <a href="mailto:dineshbarri1997@gmail.com" className="social-icon">
+                <a href="mailto:charleswest552@yahoo.com" className="social-icon">
                   <Mail size={20} />
                 </a>
               </div>

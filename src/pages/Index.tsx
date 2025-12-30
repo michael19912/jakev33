@@ -35,31 +35,9 @@ const Index = () => {
         <Skills />
         <Experience />
         <Projects />
-        <Education />
-
-        {showAllCertifications ? (
-          <Certifications />
-        ) : (
-          <>
-            <Certifications limit={6} />
-            <div className="text-center pb-12">
-              <motion.button
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5 }}
-                onClick={() => setShowAllCertifications(true)}
-                className="btn-primary"
-              >
-                View All Certifications
-                <ChevronRight size={18} />
-              </motion.button>
-            </div>
-          </>
-        )}
-
         <Contact />
       </main>
-      <Footer />
+      {/* <Footer /> */}
     </div>
   );
 };

@@ -5,18 +5,19 @@ import { ChevronDown } from 'lucide-react';
 
 const experiences = [
   {
-    title: 'Data Analyst',
-    company: 'Cognizant',
+    title: 'Senior Software Engineer',
+    company: 'inoxoft',
     image: '/cognizant.png',
-    period: 'Jun 2019 - Jul 2023',
+    period: 'Sep 2022 - Nov 2025',
     location: 'Hyderabad, India · On-site',
     description:
-      'Delivered analytics solutions and automated reporting systems for Google Maps operations, driving real-time insights and operational efficiency across large-scale processes. Specialized in scalable dashboards, ETL automation, SQL analytics, and production reporting pipelines.',
+      'Delivered scalable full stack platforms and data driven systems, supporting 100k+ users with high performance APIs and reliable cloud infrastructure. Specialized in modern frontend frameworks, backend services, search and analytics optimization and automated CI/CD pipelines for production grade applications.',
     achievements: [
-      'Built end-to-end analytics dashboards that reduced bug resolution time by 40% through automated alerts, SLO/ETA triggers, and structured monitoring.',
-      'Developed impact analysis frameworks for call operations, improving call-success accuracy by 25% and supporting a 15% increase in human-connect rates.',
-      'Automated ETL & data quality workflows using Python and SQL, reducing manual effort by 60% and improving data reliability.',
-      'Created performance intelligence dashboards featuring 25+ KPIs to streamline workforce planning and improve operational decision-making.',
+      'Built and scaled full stack applications using React, Angular, Svelte (frontend) and Node.js, NestJS, Django (backend), supporting 100k+ monthly users with sub 200ms API response times.',
+      'Improved search accuracy and content relevance by 30%+ using PostgreSQL, Elasticsearch, NLP and LLM based text analysis.',
+      'Designed Docker based microservices deployed on AWS, achieving 99.9% uptime while reducing infrastructure costs by 20% through efficient resource utilization.',
+      'Implemented CI/CD pipelines with GitHub Actions, Jest and Cypress, cutting release cycles from days to under 1 hour and reducing production bugs by 30%.',
+      'Led cross functional collaboration, conducted code reviews and introduced best practices that resolved overall code maintainability and onboarding speed.',
     ],
     technologies: [
       'SQL',
@@ -32,17 +33,18 @@ const experiences = [
     ],
   },
   {
-    title: 'Machine Learning Engineer Intern',
-    company: 'Atharvo',
+    title: 'Full Stack Engineer',
+    company: 'AllianceTek',
     image: '/atharvo.png',
-    period: 'Feb 2019 – Apr 2019',
+    period: 'Aus 2018 – Nov 2021',
     location: 'Karnataka, India',
     description:
-      'Developed and optimized machine learning solutions for real-world applications, including feature engineering, model evaluation, and scalable workflows to support data-driven decisions and improve performance metrics.',
+      'Delivered responsive, high performance web applications for enterprise and startup clients across fintech, healthcare and ecommerce. Specialized in scalable frontends, optimized APIs, secure SaaS architectures and mentoring teams to build clean, reliable and compliant production systems.',
     achievements: [
-      'Built and fine-tuned supervised learning models to increase prediction accuracy and stability.',
-      'Created robust data preprocessing flows for feature engineering and dataset transformation.',
-      'Collaborated with cross-functional teams to integrate ML outputs into usable workflows.',
+      'Built responsive, high performance applications using React, Next.js, Vue.js, Nuxt.js, Node.js, Laravel, supporting enterprise and startup clients across fintech, healthcare, and ecommerce. ',
+      'Developed REST and GraphQL APIs handling thousands of concurrent requests, optimizing backend performance with Redis caching and database indexing.',
+      'Contributed to SaaS platforms serving regulated industries, implementing secure authentication, audit logging and data protection standards.',
+      'Mentored junior developers, assisted with complex debugging and promoted clean coding practices, improving team velocity and reducing rework.',
     ],
     technologies: [
       'Python',
@@ -55,18 +57,17 @@ const experiences = [
     ],
   },
   {
-    title: 'Software Engineer',
-    company: 'HackerEarth',
+    title: 'Full Stack Developer',
+    company: '10Com Web Development',
     image: '/hackerearth.png',
-    period: 'Mar 2017 – Feb 2019',
+    period: 'May 2016 – May 2018',
     location: 'Bengaluru, Karnataka, India · Remote',
     description:
-      'Developed algorithm-driven programming challenges and assessment content to support global technical hiring and competitive coding events. Focused on high-quality problem design and robustness validations.',
+      'Delivered interactive, mobile first web applications with modern UI frameworks, improving user engagement and conversions. Specialized in frontend–backend integration, performance optimization and ongoing maintenance to ensure fast, accessible and reliable client websites.',
     achievements: [
-      'Authored algorithmic problems across multiple difficulty levels for global contests.',
-      'Developed test suites with edge-case coverage and optimal execution constraints.',
-      'Improved problem quality metrics through clearer problem statements and reference solutions.',
-      'Scaled content creation that supported thousands of developers and hiring teams.',
+      'Delivered interactive, mobile first web applications using Bootstrap, Tailwind CSS, React, jQuery, improving client engagement and conversion rates.',
+      'Integrated frontend interfaces with Node.js/Express APIs and MySQL/PostgreSQL databases, ensuring reliable data flow and performance.',
+      'Maintained and optimized client websites, resolving browser compatibility issues, improving accessibility and achieving 20–40% faster load times.',
     ],
     technologies: [
       'Algorithms',
@@ -103,9 +104,9 @@ export const Experience = () => {
           <h2 className="font-display text-3xl sm:text-4xl font-bold mb-4">
             Professional <span className="gradient-text">Journey</span>
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
+          {/* <p className="text-muted-foreground max-w-2xl mx-auto">
             From data analytics to automation and ML-driven insights, here’s my experience delivering business value with scalable solutions.
-          </p>
+          </p> */}
         </motion.div>
 
         <div className="max-w-4xl mx-auto relative">
@@ -138,7 +139,7 @@ export const Experience = () => {
                       <div className="flex items-start gap-4 md:gap-6 mb-6">
                         {/* Logo Container */}
                         <div className="shrink-0">
-                          <div className="w-20 h-16 md:w-24 md:h-18 rounded-xl bg-transparent flex items-center justify-center">
+                          {/* <div className="w-20 h-16 md:w-24 md:h-18 rounded-xl bg-transparent flex items-center justify-center">
                             {exp.image ? (
                               <img
                                 src={exp.image}
@@ -146,7 +147,7 @@ export const Experience = () => {
                                 className="w-full h-full object-contain p-0"
                               />
                             ) : null}
-                          </div>
+                          </div> */}
                         </div>
 
                         {/* Title & Company */}
@@ -162,11 +163,11 @@ export const Experience = () => {
                             <span className="flex items-center gap-1.5">
                               📅 {exp.period}
                             </span>
-                            {exp.location && (
+                            {/* {exp.location && (
                               <span className="flex items-center gap-1.5">
                                 🌍 {exp.location}
                               </span>
-                            )}
+                            )} */}
                           </div>
                         </div>
                       </div>
@@ -212,7 +213,7 @@ export const Experience = () => {
                             </div>
 
                             {/* Technologies */}
-                            <div>
+                            {/* <div>
                               <h5 className="flex items-center gap-2 text-sm font-semibold text-foreground mb-3">
                                 <span className="text-primary">💻</span> Technologies Used
                               </h5>
@@ -226,7 +227,7 @@ export const Experience = () => {
                                   </span>
                                 ))}
                               </div>
-                            </div>
+                            </div> */}
                           </div>
                         </motion.div>
                       )}

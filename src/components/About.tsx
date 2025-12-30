@@ -5,16 +5,6 @@ import { TrendingUp, Brain, Code2, Trophy, Zap, Users } from 'lucide-react';
 
 const highlights = [
   {
-    icon: TrendingUp,
-    title: 'Data Analytics',
-    description: 'Transforming raw data into actionable insights through EDA, statistical modeling, and visualization.',
-  },
-  {
-    icon: Brain,
-    title: 'Machine Learning',
-    description: 'Building predictive models, ML pipelines, and deploying intelligent systems.',
-  },
-  {
     icon: Code2,
     title: 'Clean Code',
     description: 'Writing maintainable, scalable code that stands the test of time',
@@ -23,11 +13,6 @@ const highlights = [
     icon: Trophy,
     title: 'Problem Solver',
     description: 'Breaking down complex problems into scalable, efficient solutions.',
-  },
-  {
-    icon: Zap,
-    title: 'AI Agent Developer',
-    description: 'Designing and deploying AI agents & automations using n8n and RAG workflows to connect knowledge, LLMs, and business systems for automated decisioning.',
   },
   {
     icon: Users,
@@ -67,12 +52,12 @@ export const About = () => {
           >
             <h3 className="font-display text-xl font-semibold mb-4 gradient-text">Background</h3>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
-              <p>
-                With over 4 years of experience in <span className="text-foreground font-medium">Data Science and Data Analytics</span>, my career has been centered around turning data into clarity, intelligence, and real business value. I’ve worked across the full data lifecycle—exploring messy datasets, building ML models, creating dashboards, and developing automation systems that help teams work smarter. Over time, this naturally led me into <span className="text-primary font-medium">AI Agent development</span>, where I now build n8n workflows and RAG-powered assistants that combine domain knowledge with the capabilities of modern LLMs. For me, the most rewarding projects are the ones where analytics and AI come together to make someone’s work easier, faster, or more informed.
-              </p>
-              <p>
-                What motivates me is solving problems that don’t have obvious answers. <span className="text-primary font-medium">Competitive programming</span> shaped the way I think—break the challenge down, explore patterns, and build solutions that are both simple and scalable. Whether I’m designing a data pipeline, optimizing a model, or creating an AI-driven automation, I aim to deliver tools that feel reliable, intuitive, and genuinely helpful. I’m driven by continuous learning, practical impact, and the belief that well-designed data systems can meaningfully improve how people and teams make decisions.
-              </p>
+             <p>
+              Senior Full Stack Engineer with more than 10 years of experience in designing and delivering scalable and high performance web applications.
+Strong background in building end to end solutions by leveraging modern JavaScript frameworks, backend APIs and cloud infrastructure.
+Proven ability to translate business needs into reliable, maintainable systems while working closely with product, design and operations teams.
+Proficient in API integrations, automating processes, optimizing performance and leading projects from architecture to production.
+             </p>
             </div>
           </motion.div>
 

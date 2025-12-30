@@ -18,8 +18,8 @@ export const Footer = () => {
         <div className="flex flex-col items-center">
           {/* Logo */}
           <a href="#" className="font-display text-2xl font-bold mb-6">
-            <span className="gradient-text">Dinesh</span>
-            <span className="text-foreground"> Barri</span>
+            <span className="gradient-text">Charles</span>
+            <span className="text-foreground"> West</span>
           </a>
 
           {/* Social Links */}
@@ -50,10 +50,10 @@ export const Footer = () => {
           </nav>
 
           {/* Copyright */}
-          <div className="text-center text-sm text-muted-foreground">
+          {/* <div className="text-center text-sm text-muted-foreground">
             <p>© {new Date().getFullYear()} Dinesh Barri. All rights reserved.</p>
             <p className="mt-1">Data Analyst | Data Scientist | AI Agent Developer</p>
-          </div>
+          </div> */}
         </div>
       </div>
     </footer>

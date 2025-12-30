@@ -4,112 +4,110 @@ import { useRef, useState } from 'react';
 import { ExternalLink, Github, ChevronRight } from 'lucide-react';
 
 const categories = [
-  '🎯 All Projects',
-  '🌐 Web Development',
-  '🤖 AI & Automation',
-  '📊 PowerBI',
-  '📈 Tableau',
-  '🧠 ML & Data Science',
-  '💾 SQL',
 ];
 
 const projects = [
   {
-    title: 'Olympic Data Analytics Dashboard',
-    description: 'Interactive Power BI dashboard visualizing 120 years of Olympic history (1896–2016). Comprehensive analysis of medal distributions, athlete performance, and global trends.',
-    tags: ['Power BI', 'Data Visualization', 'Data Analysis', 'Olympics'],
+    title: 'SquareSigns',
+    description: 'Collaborated with team members to develop a full stack web application using React and Node.js, implementing modular components, REST APIs, database integration and scalable, maintainable backend architecture.',
+    tags: ['Javascript', 'React', 'Node', 'MongoDB'],
     categories: ['📊 PowerBI'],
     github: 'https://github.com/dineshbarri/Olympic-Data-Analytics-Dashboard-1896-2016-Power-BI-Insights',
-    live: 'https://www.novypro.com/project/interactive-olympics-analysis-',
-    image: '/project-olympic.png',
+    live: 'https://www.squaresigns.com/',
+    image: '/2.jpg',
   },
   {
-    title: 'Ireland Hotel Pricing & Ratings Analysis',
-    description: 'End-to-end analytics pipeline transforming raw hotel listings into actionable insights, revealing the relationship between price, ratings, and location across Ireland.',
-    tags: ['Python', 'SQL', 'Data Engineering', 'Netlify'],
+    title: 'City Drinks',
+    description: 'CityDrinks’ ecommerce platform features a React/Redux and Tailwind CSS frontend, Node.js/Express backend with MongoDB, integrated Stripe/PayPal payments, JWT authentication, REST APIs and CI/CD pipelines.',
+    tags: ['React', 'Redux', 'Tailwind CSS', 'Node', 'Express','MongoDB'],
     categories: ['📊 PowerBI', '🧠 ML & Data Science', '💾 SQL'],
     github: 'https://github.com/dineshbarri/ireland-hotel-pricing-ratings-analysis',
-    live: 'https://www.novypro.com/project/ireland-hotel-intelligence-dashboard',
-    image: '/project-hotel.png',
+    live: 'https://citydrinks.com/',
+    image: '/1.jpg',
   },
+
   {
-    title: 'AI Video Factory - Veo3 Automation',
-    description: 'Automated video creation system powered by Google Veo3 and n8n — generate, store, and publish AI-generated videos with captions, Drive uploads, and YouTube automation.',
-    tags: ['AI', 'Automation', 'Google Gemini', 'n8n', 'YouTube'],
+    title: 'Andrews Acres Gourmet Mushrooms',
+    description: 'For Andrews Acres, I contributed build a responsive ecommerce platform featuring a React frontend with Redux and Tailwind CSS, a Node.js/Express backend with MongoDB, integrated Stripe/PayPal payments, JWT authentication, REST APIs.',
+    tags: ['React', 'Redux', 'Tailwind CSS', 'Node', 'Express','MongoDB','AWS'],
     categories: ['🤖 AI & Automation'],
     github: 'https://github.com/dineshbarri/AI-Video-Factory-Veo3-Automation-Pipeline',
-    image: '/project-ai-video.png',
+    image: '/121.jpg',
+    live: 'https://andrewsacres.com/',
   },
+
   {
-    title: 'Plemdo AI Enterprise Analytics',
-    description: 'From WhatsApp message to boardroom report in 60 seconds. AI-powered analytics that transforms conversations into consultant-grade intelligence.',
-    tags: ['AI', 'WhatsApp API', 'n8n', 'Data Analysis'],
+    title: 'Riverbend Home',
+    description: 'Built a responsive ecommerce platform for Riverbend Home using Vue.js, Laravel, MySQL, and Tailwind CSS, integrating Stripe payments, inventory APIs and optimizing frontend performance and backend scalability.',
+    tags: ['Vue', 'Laravel', 'MySQL', 'Tailwind CSS',],
     categories: ['🤖 AI & Automation'],
     github: 'https://github.com/dineshbarri/Plemdo-AI-Enterprise-Analytics',
-    image: '/project-plemdo.png',
+    image: '/6.jpg',
+    live: 'https://riverbendhome.com/',
   },
   {
-    title: 'Neural Digit Recognizer',
-    description: 'Interactive web app built with Flask and PyTorch that recognizes handwritten digits using a Convolutional Neural Network (CNN). Includes Docker deployment.',
-    tags: ['PyTorch', 'Flask', 'Deep Learning', 'Docker', 'CNN'],
+    title: 'BonniesBarkery',
+    description: 'Collaborated with team members to develop modular Vue.js components and Laravel controllers, applying clean architecture, reusable logic and API driven workflows to improve maintainability and accelerate feature delivery.',
+    tags: ['Vue','Php','Laravel', 'MySQL', 'Tailwind CSS',],
     categories: ['🌐 Web Development', '🧠 ML & Data Science'],
     github: 'https://github.com/dineshbarri/Neural_Digit_Recognizer',
-    live: 'https://neural-digit-recognizer-t47d.onrender.com/',
-    image: '/project-neural.png',
+    live: 'https://bonniesbarkery.com/',
+    image: '/work7.jpg',
   },
   {
-    title: 'Harry Potter Data Analytics',
-    description: 'Interactive Tableau dashboard uncovering fascinating insights from Harry Potter book sales, awards, and release trends across the wizarding universe.',
-    tags: ['Tableau', 'Data Visualization', 'EDA'],
+    title: 'Fultongrace',
+    description: 'Worked with colleagues to build Fulton Grace site using React/Redux frontend, Tailwind CSS, Django/PostgreSQL backend, REST APIs, JWT auth, Elasticsearch search, responsive design and CI/CD pipelines.',
+    tags: ['React', 'Django', 'Terraform', 'Tailwind CSS', 'PostgreSQL','AWS'],
     categories: ['📈 Tableau'],
     github: 'https://github.com/dineshbarri/Wizarding-Analytics-Harry-Potter-Through-Data-',
-    live: 'https://public.tableau.com/app/profile/dinesh.barri8170/viz/TheWizardingWorldUnveiledAHarryPotterDataJourney/Dashboard1',
-    image: '/project-hp.png',
+    live: 'https://fultongrace.com',
+    image: '/12.jpg',
   },
   {
-    title: 'Titanic Survivors Dashboard',
-    description: 'Visualization uncovering survival patterns based on gender, age, class, and fare. Interactive Tableau dashboard with comprehensive analysis.',
-    tags: ['Tableau', 'Data Visualization', 'Analytics'],
+    title: 'Thoroughbredford',
+    description: 'Developed and managed the Thoroughbred Ford platform with Svelte frontend and Node.js backend, integrating Stripe payments, Google Maps, REST APIs and delivering scalable, high performance solutions.',
+    tags: ['Svelte', 'Node', 'MySQL', 'Google Maps',],
     categories: ['📈 Tableau'],
     github: 'https://github.com/dineshbarri/Titanic-Survivors-Analysis-Dashboard',
-    live: 'https://public.tableau.com/app/profile/dinesh.barri8170/viz/TitanicSurvivorsAnalysisDashboard/TitanicPassengersOverview',
-    image: '/project-titanic.png',
+    live: 'https://www.thoroughbredford.com/',
+    image: '/13.jpg',
   },
   {
-    title: 'Netflix SQL Analysis',
-    description: 'End-to-end SQL analytics project powered by MySQL — uncovering global streaming trends, ratings, and regional insights from Netflix data.',
-    tags: ['MySQL', 'SQL', 'Data Analysis'],
+    title: 'Roistat',
+    description: 'Collaborated with a team to develop a dynamic full stack platform using React frontend and Django/Python backend, styled with Bootstrap & AnimateCSS, deployed on AWS for high performance and responsive user experience',
+    tags: ['React', 'Python', 'Django', 'Bootstrap','AnimateCSS', 'AWS'],
     categories: ['💾 SQL'],
     github: 'https://github.com/dineshbarri/Netflix_Sql_Analysis',
-    image: '/project-netflix.png',
+    live: 'https://roistat.com/',
+    image:'/4.jpg'
   },
   {
-    title: 'COVID-19 Ireland Dashboard',
-    description: 'Data-driven app visualizing Ireland\'s COVID-19 trends using open-source datasets. Interactive charts and real-time filtering.',
-    tags: ['JavaScript', 'HTML', 'CSS', 'Data Visualization'],
+    title: 'Guideline Central',
+    description: 'I contributed to building Guideline Central web platform with Laravel, developing modular components, integrating APIs and databases and delivering a scalable, high performance solution.',
+    tags: ['Php', 'Laravel', 'AWS', 'AMP',],
     categories: ['🌐 Web Development'],
     github: 'https://github.com/dineshbarri/covid19-ireland-dashboard',
-    live: 'https://dineshbarri-ireland-covid19-analysis.netlify.app/',
-    image: '/project-covid.png',
+    live: 'https://www.guidelinecentral.com/',
+    image: '/19.jpg',
   },
-  {
-    title: 'Retail Pulse Dashboard',
-    description: 'Comprehensive analytics platform empowering business leaders to explore sales, profit, and order trends across categories, time, and regions. Built with Tableau for actionable insights.',
-    tags: ['Tableau', 'Data Visualization', 'Business Intelligence', 'Analytics'],
-    categories: ['📈 Tableau'],
-    github: 'https://github.com/dineshbarri/Retail_Pulse-Dashboard',
-    live: 'https://public.tableau.com/app/profile/dinesh.barri8170/viz/RetailPulseDashboard/RetailAnalysisDashboarding',
-    image: '/project-retail-pulse.png',
-  },
-  {
-    title: 'Ireland Hotel Analytics Website',
-    description: 'Interactive analytics dashboard analyzing Irish hospitality market with real-time data visualization. Features interactive maps, price vs quality analysis, advanced filtering, and mobile-responsive design showcasing modern web development excellence.',
-    tags: ['JavaScript', 'HTML', 'CSS', 'ECharts', 'Leaflet', 'Data Visualization'],
-    categories: ['🌐 Web Development'],
-    github: 'https://github.com/dineshbarri/Ireland-Hotel-Analytics-Website',
-    live: 'https://ireland-hotels-dineshbarri.netlify.app/',
-    image: '/project-ireland-hotel-web.png',
-  },
+  // {
+  //   title: 'Retail Pulse Dashboard',
+  //   description: 'Comprehensive analytics platform empowering business leaders to explore sales, profit, and order trends across categories, time, and regions. Built with Tableau for actionable insights.',
+  //   tags: ['Tableau', 'Data Visualization', 'Business Intelligence', 'Analytics'],
+  //   categories: ['📈 Tableau'],
+  //   github: 'https://github.com/dineshbarri/Retail_Pulse-Dashboard',
+  //   live: 'https://public.tableau.com/app/profile/dinesh.barri8170/viz/RetailPulseDashboard/RetailAnalysisDashboarding',
+  //   image: '/project-retail-pulse.png',
+  // },
+  // {
+  //   title: 'Ireland Hotel Analytics Website',
+  //   description: 'Interactive analytics dashboard analyzing Irish hospitality market with real-time data visualization. Features interactive maps, price vs quality analysis, advanced filtering, and mobile-responsive design showcasing modern web development excellence.',
+  //   tags: ['JavaScript', 'HTML', 'CSS', 'ECharts', 'Leaflet', 'Data Visualization'],
+  //   categories: ['🌐 Web Development'],
+  //   github: 'https://github.com/dineshbarri/Ireland-Hotel-Analytics-Website',
+  //   live: 'https://ireland-hotels-dineshbarri.netlify.app/',
+  //   image: '/project-ireland-hotel-web.png',
+  // },
 ];
 
 export const Projects = () => {
@@ -136,9 +134,9 @@ export const Projects = () => {
           <h2 className="font-display text-3xl sm:text-4xl font-bold mb-4">
             Featured <span className="gradient-text">Projects</span>
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
+          {/* <p className="text-muted-foreground max-w-2xl mx-auto">
             A selection of my recent work in data analytics, machine learning, and AI automation
-          </p>
+          </p> */}
         </motion.div>
 
         {/* Category Filter Bar */}
@@ -165,7 +163,7 @@ export const Projects = () => {
           ))}
         </motion.div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8">
           {displayedProjects.map((project, index) => (
             <motion.div
               key={project.title}
@@ -198,7 +196,7 @@ export const Projects = () => {
                   ))}
                 </div>
                 <div className="flex gap-4 mt-auto">
-                  <a
+                  {/* <a
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -206,7 +204,7 @@ export const Projects = () => {
                   >
                     <Github size={18} />
                     View Code
-                  </a>
+                  </a> */}
                   {project.live && (
                     <a
                       href={project.live}
