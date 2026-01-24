@@ -112,13 +112,13 @@ export const Contact = () => {
             <div className="mt-8">
               <p className="text-sm text-muted-foreground mb-4">Connect on social media</p>
               <div className="flex gap-3">
-                <a href="https://www.linkedin.com/in/charles-west-bb3082399/" target="_blank" rel="noopener noreferrer" className="social-icon">
+                <a href="https://www.linkedin.com/in/jake-andersen-815645396" target="_blank" rel="noopener noreferrer" className="social-icon">
                   <Linkedin size={20} />
                 </a>
-                <a href="https://github.com/charleswest10" target="_blank" rel="noopener noreferrer" className="social-icon">
+                <a href="https://github.com/Newidea3" target="_blank" rel="noopener noreferrer" className="social-icon">
                   <Github size={20} />
                 </a>
-                <a href="mailto:charleswest552@yahoo.com" className="social-icon">
+                <a href="mailto:jakeandersen33@outlook.com" className="social-icon">
                   <Mail size={20} />
                 </a>
               </div>

@@ -58,7 +58,7 @@ export const Hero = () => {
           >
             <TypeWriter
               words={[
-                'Senior Full Stack Developer',
+                'Senior Software Engineer',
               ]}
               className="text-primary font-semibold"
             />
@@ -70,7 +70,7 @@ export const Hero = () => {
             transition={{ duration: 0.6, delay: 0.5 }}
             className="text-muted-foreground mb-8 max-w-xl leading-relaxed"
           >
-            Based in Tennessee, United States.
+            Based in Oklahoma, United States.
             <br /><br />
             I build scalable, high performance web applications end to end combining modern JavaScript frameworks, backend APIs and cloud infrastructure to turn business needs into clean, reliable and maintainable systems.
           </motion.p>
@@ -82,13 +82,13 @@ export const Hero = () => {
             transition={{ duration: 0.6, delay: 0.6 }}
             className="flex gap-4 mb-10"
           >
-            <a href="https://github.com/charleswest10" target="_blank" rel="noopener noreferrer" className="social-icon">
+            <a href="https://github.com/Newidea3" target="_blank" rel="noopener noreferrer" className="social-icon">
               <Github size={20} />
             </a>
-            <a href="https://www.linkedin.com/in/charles-west-bb3082399/" target="_blank" rel="noopener noreferrer" className="social-icon">
+            <a href="https://linkedin.com/in/jake-andersen-815645396" target="_blank" rel="noopener noreferrer" className="social-icon">
               <Linkedin size={20} />
             </a>
-            <a href="mailto:charleswest552@yahoo.com" className="social-icon">
+            <a href="mailto:jakeandersen33@outlook.com" className="social-icon">
               <Mail size={20} />
             </a>
           </motion.div>
@@ -104,8 +104,8 @@ export const Hero = () => {
               View Projects
               <ArrowDown size={18} className="-rotate-90" />
             </a>
-            <a href="/Charles-West-FlowCV-Resume-20251230.pdf"
-              download="Charles-West-FlowCV-Resume-20251230.pdf"
+            <a href="/Jake-Andersen-Resume.pdf"
+              download="Jake-Andersen-Resume.pdf"
               className="btn-secondary flex items-center gap-2"
             >
               Resume

@@ -53,7 +53,7 @@ export const About = () => {
             <h3 className="font-display text-xl font-semibold mb-4 gradient-text">Background</h3>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
              <p>
-              Senior Full Stack Engineer with more than 10 years of experience in designing and delivering scalable and high performance web applications.
+              Senior Software Engineer with more than 10 years of experience in designing and delivering scalable and high performance web applications.
 Strong background in building end to end solutions by leveraging modern JavaScript frameworks, backend APIs and cloud infrastructure.
 Proven ability to translate business needs into reliable, maintainable systems while working closely with product, design and operations teams.
 Proficient in API integrations, automating processes, optimizing performance and leading projects from architecture to production.

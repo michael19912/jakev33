@@ -33,7 +33,7 @@ const experiences = [
     ],
   },
   {
-    title: 'Full Stack Engineer',
+    title: 'Software Engineer',
     company: 'AllianceTek',
     image: '/atharvo.png',
     period: 'Aus 2018 – Nov 2021',
@@ -57,17 +57,17 @@ const experiences = [
     ],
   },
   {
-    title: 'Full Stack Developer',
+    title: 'Software Engineer',
     company: '10Com Web Development',
     image: '/hackerearth.png',
     period: 'May 2016 – May 2018',
     location: 'Bengaluru, Karnataka, India · Remote',
     description:
-      'Delivered interactive, mobile first web applications with modern UI frameworks, improving user engagement and conversions. Specialized in frontend–backend integration, performance optimization and ongoing maintenance to ensure fast, accessible and reliable client websites.',
+      'Built scalable, user friendly web applications with optimized performance, reliable data flow and improved accessibility across browsers.',
     achievements: [
-      'Delivered interactive, mobile first web applications using Bootstrap, Tailwind CSS, React, jQuery, improving client engagement and conversion rates.',
-      'Integrated frontend interfaces with Node.js/Express APIs and MySQL/PostgreSQL databases, ensuring reliable data flow and performance.',
-      'Maintained and optimized client websites, resolving browser compatibility issues, improving accessibility and achieving 20–40% faster load times.',
+      'Developed and maintained scalable web applications with React, Bootstrap and Tailwind CSS, integrated with C#/.NET (ASP.NET Core) backend services. ',
+      'Designed and consumed REST APIs, implemented database logic using MySQL and PostgreSQL and ensured efficient data flow and system performance.',
+      'Improved application reliability, accessibility and cross browser compatibility while achieving 20–40% faster page load times.',
     ],
     technologies: [
       'Algorithms',

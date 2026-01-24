@@ -9,7 +9,7 @@ const skillCategories = [
   },
   {
     title: 'Backend',
-    skills: ['Node', 'Express', 'Nest', 'PHP', 'Laravel', 'Python', 'Django', 'FastAPI'],
+    skills: ['Node', 'Express', 'Nest', 'PHP', 'Laravel', 'Python', 'Django', 'FastAPI', 'C#', '.Net'],
   },
   {
     title: 'Database',
